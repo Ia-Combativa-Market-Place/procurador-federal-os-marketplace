@@ -1,6 +1,6 @@
 # Procurador Federal OS — marketplace
 
-Marketplace local do plugin **Procurador Federal OS**, voltado à advocacia pública federal.
+Marketplace oficial do plugin **Procurador Federal OS**, voltado à advocacia pública federal.
 
 ## Instalação
 
