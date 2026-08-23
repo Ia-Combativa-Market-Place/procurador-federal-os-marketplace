@@ -1,0 +1,14 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo '[procurador-federal-os] Advocacia pública federal carregada. Use /procurador para abrir o caso — a tese sai conferida contra o repetitivo vigente.'"
+          }
+        ]
+      }
+    ]
+  }
+}

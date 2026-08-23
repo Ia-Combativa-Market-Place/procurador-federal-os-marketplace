@@ -1,0 +1,18 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "procurador-federal-os-marketplace",
+  "description": "Marketplace oficial do Procurador Federal OS, para advocacia pública federal.",
+  "owner": {
+    "name": "Sbroggio Advocacia & IA Combativa"
+  },
+  "plugins": [
+    {
+      "name": "procurador-federal-os",
+      "source": "./procurador-federal-os",
+      "description": "Sistema operacional da advocacia pública federal: AGU, PGF, PGU e PGFN, execução fiscal da União, CARF, transação tributária, autarquias, INSS, servidores e controle de vigência.",
+      "author": {
+        "name": "Sbroggio Advocacia & IA Combativa"
+      }
+    }
+  ]
+}
